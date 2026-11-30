@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo JS</title>
+    <link rel="stylesheet" href="battaglia_modello.css">
+    <script src="battaglia_modello.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>TODO JS</h1>
+
+        <div class="input-group">
+            <input type="text" id="todo-input" placeholder="my todo item">
+            
+            <select id="priority-select">
+                <option value="Bassa" selected>Bassa</option>
+                <option value="Media">Media</option>
+                <option value="Alta">Alta</option>
+            </select>
+
+            <button id="add-btn" type="button" onclick="addTodo()">+</button>
+        </div>
+
+        <hr class="divider">
+
+        <ul id="todo-list"></ul>
+    </div>
+
+</body>
+</html>

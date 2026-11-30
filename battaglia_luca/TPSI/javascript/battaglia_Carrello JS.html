@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="./battaglia_Carrello JS_files/carrello_js_template.css">
+    <script src="battaglia_carrello.js"></script>
+    <title>Carrello JS</title>
+</head>
+
+<body>
+    <h1 class="main-title">Carrello JS</h1>
+    <table id="carrello">
+        <tbody>
+            <tr>
+                <th>Prodotto</th>
+                <th>Quantità</th>
+                <th>Costo</th>
+                <th></th>
+                <th></th>
+            </tr>
+            <tr>
+                <td><input id="prodoo" type="text" size="30"></td>
+                <td><input id="qty" type="number" min="1"></td>
+                <td><input id="costo" type="number" min="1" step="0.01"></td>
+                <td>
+                    <span class="material-icons icon" onclick="aggiungiProdotto()">add</span>
+                </td>
+                <td>
+                    <span class="material-icons icon" onclick="calcolaTotale()">functions</span>
+                </td>
+            </tr>
+            <tr>
+                <td>USB Stick</td>
+                <td><input type="number" min="1" value="2" onchange="aggiornaRiga(this)"></td>
+                <td>3.99 €</td>
+                <td class="importo">7.98 €</td>
+                <td><span class="material-icons icon-remove" onclick="rimuoviProdotto(this)">remove_shopping_cart</span></td>
+            </tr>
+            <tr>
+                <td>SSD 1TB</td>
+                <td><input type="number" min="1" value="1" onchange="aggiornaRiga(this)"></td>
+                <td>56 €</td>
+                <td class="importo">56 €</td>
+                <td><span class="material-icons icon-remove" onclick="rimuoviProdotto(this)">remove_shopping_cart</span></td>
+            </tr>
+            <tr>
+                <td>Cavo USB-C</td>
+                <td><input type="number" min="1" value="5" onchange="aggiornaRiga(this)"></td>
+                <td>1.99 €</td>
+                <td class="importo">9.95 €</td>
+                <td><span class="material-icons icon-remove" onclick="rimuoviProdotto(this)">remove_shopping_cart</span></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

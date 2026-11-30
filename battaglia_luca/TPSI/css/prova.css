@@ -1,0 +1,30 @@
+body {
+    background-color: blue;
+    display: grid;      
+    place-items: center;   
+    min-height: 100vh;     
+    margin: 0;           
+}
+
+#sfondo {
+    background-color: white;
+    display: grid;
+    grid-template-columns: 1fr;
+    height: 800px;
+    width: 1500px;
+}
+
+.primo {
+    display: grid;
+    align-items: left;
+    height: 700px;
+    width: 400px;
+    padding: 20px;
+    grid-column: 1/3;
+    grid-row: 1;
+    
+}
+
+#responsive {
+    height: auto;
+}

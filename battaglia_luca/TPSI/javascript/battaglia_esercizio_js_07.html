@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="battaglia_esercizio_js_07.css">
+    <script src="battaglia_esercizio_js_07.js"></script>
+    <title>Rubrica JS</title>
+</head>
+<body>
+    <h1 class="main-title">RUBRICA JS</h1>
+
+    <table id="rubrica">
+        <tbody>
+            <tr>
+                <th>Cognome</th>
+                <th>Nome</th>
+                <th>Indirizzo</th>
+                <th>Telefono</th>
+                <th>Azioni</th>
+            </tr>
+            <tr>
+                <td><input type="text" id="cognome"></td>
+                <td><input type="text" id="nome"></td>
+                <td><input type="text" id="indirizzo"></td>
+                <td><input type="text" id="telefono"></td>
+                <td>
+                    <button onclick="cercaContatto()">Cerca</button>
+                    <button onclick="salvaContatto()">Salva</button>
+                    <button onclick="aggiornaContatto()">Aggiorna</button>
+                </td>
+            </tr>
+            <tr>
+                <td>Rossi</td>
+                <td>Mario</td>
+                <td>via Agnelli 32</td>
+                <td>334525334</td>
+                <td><button onclick="rimuoviContatto(this)">Rimuovi</button></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
