@@ -1,1 +1,0 @@
-alert("Sei doppiamente gay!!!")

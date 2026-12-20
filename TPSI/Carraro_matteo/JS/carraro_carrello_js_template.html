@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="carraro_carrello_js_template.css">
+    <title>Carrello JS</title>
+    <script src="carraro_carrello_js_template.js"></script>
+</head>
+
+<body>
+    <h1 class="main-title">Carrello JS</h1>
+    <table id="carrello">
+        <thead>
+        <tr>
+            <th>Prodotto</th>
+            <th>Quantità</th>
+            <th>Costo</th>
+            <th></th>
+            <th></th>
+        </tr>
+        <tr>
+            <td><input id="prodotto" type="text" size="30" /></td>
+            <td><input id="qty" type="number" min="1" /></td>
+            <td><input id="costo" type="number" min="1" /></td>
+            <td>
+                <span class="material-icons icon" onclick="add()">add</span>
+            </td>
+            <td>
+                <span class="material-icons icon" onclick="totale()">functions</span>
+            </td>
+        </tr>
+        </thead>
+        <tbody id="tbody">
+        <tr>
+        </tbody>
+        <tr>
+            <td colspan="4">
+                <hr>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3">TOTALE</td>
+            <td id="complessivo">73.93 &euro;</td>
+        </tr>
+    </table>
+</body>
+
+</html>

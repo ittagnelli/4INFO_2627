@@ -1,0 +1,73 @@
+#cont{
+    margin: auto;
+    position: relative;
+    top: 100px;
+    border: 10px solid blue;
+    width: 600px;
+    height: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+.item{
+    border: 2px solid rgb(149, 255, 0);
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    display: flex;             /* Trasforma l'item in un contenitore flex */
+    justify-content: center;   /* Centra il testo in orizzontale */
+    align-items: center;       /* Centra il testo in VERTICALE */
+    text-align: center;
+    color: azure;
+    background-color: blueviolet;
+}
+
+.b{
+    align-self: flex-end;
+}
+
+.d{
+    flex-grow: 2;
+}
+
+#cont2{
+    margin: auto;
+    position: relative;
+    top: 100px;
+    border: 10px solid blue;
+    width: 600px;
+    height: 600px;
+    background-color: aqua;
+    display: grid;
+    grid-template: 1fr 1fr 1fr 1fr/ 1fr 1fr 1fr;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;    
+}
+
+.item2{
+    width: 100px;
+    height: 100px;
+    border: green solid 5px;
+    background-color: palevioletred;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+@media all 
+and (min-width: 1700px) {
+    #cont{background-color: red;}
+}
+/* Schermi Desktop o Portatili */
+@media all 
+and (min-width: 1280px) 
+and (max-width: 1699px) {
+    #cont {background-color: blue;}
+}

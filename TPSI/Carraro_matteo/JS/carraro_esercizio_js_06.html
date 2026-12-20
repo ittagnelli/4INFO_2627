@@ -1,0 +1,52 @@
+<!DOCTYPE html> <!-- HTML5-->
+<html lang="it">
+<!-- Pagina HTML -->
+
+<head>
+    <!-- Qui vanno inserite informazioni relative alla pagina ma che non saranno visualizzate -->
+    <!-- sezione meta Fornisce informazioni al web browser e ai motori di ricerca per il processo di indicizzazione -->
+    <meta charset="UTF-8" />
+    <meta name="author" content="Antonio Mancuso" />
+    <meta name="description" content="Empty Page" />
+    <meta name="keywords" content="js" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>empty</title>
+    <script src="carraro_esercizio_js_06.js"></script>
+    <style>
+        .colore{
+            background-color: blue;
+            border-color: blue;
+        }
+
+        .grassetto{
+            font-weight: bold;
+        }
+
+        .bordo{
+            border: 5px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Inserisci nome e media dei voti di uno studente</h1>
+    <input id="nome" placeholder="nome studente">
+    <input id="media" placeholder="media voti">
+    <button onclick="change()">add</button>
+    <button type="number" onclick="colore()">cambia</button>
+    <button onclick="Grass()"> Grassetto</button>
+    <button onclick="Blue()"> Blu</button>
+    <button onclick="Bordo()"> bordo</button>
+ 
+    <hr>
+    <table border="auto" width="200px" height="90px" id="tab">
+        <tbody>
+            <tr>
+                <td id="riga1">nome</td>
+                <td id="riga2">cognome</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

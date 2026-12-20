@@ -1,0 +1,48 @@
+
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+#int{
+    width: 700px;
+    height: 180px;
+}
+
+#inp{
+    width: 500px;
+    border: 1px solid;
+    margin-right: 30px;
+}
+
+#tit{
+    font-size: 50px;
+    font-weight: 800;
+    font-family:'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+
+#cho{
+    margin-left: 5px;
+}
+
+.add{
+    border: 0px;
+    background-color: transparent;
+    width: 20px;
+    color: green;
+}
+
+hr{
+    height:10px;
+    align-items: center;
+    width: 80%;
+    background-color: gray;
+}
+
+.barrato{
+    text-decoration: line-through;
+}
+
