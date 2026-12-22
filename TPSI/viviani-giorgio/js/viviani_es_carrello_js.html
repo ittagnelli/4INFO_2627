@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Viviani_es_carrello_js_files/icon.css">
+    <link rel="stylesheet" href="viviani_es_carrello_js.css">
+    <title>Carrello JS</title>
+</head>
+
+<body>
+    <h1 class="main-title">Carrello JS</h1>
+    <table id="carrello">
+        <thead>
+            <tr>
+                <th>Prodotto</th>
+                <th>Quantità</th>
+                <th>Costo</th>
+                <th></th>
+                <th></th>
+            </tr>
+            <tr>
+                <td><input id="prodoo" type="text" size="30"></td>
+                <td><input id="qty" type="number" min="1"></td>
+                <td><input id="costo" type="number" min="1" step="0.01"></td>
+                <td>
+                    <span class="material-icons icon" onclick="aggiungi()">add</span>
+                </td>
+                <td>
+                    <span class="material-icons icon" onclick="calcolaTotale()">functions</span>
+                </td>
+            </tr>
+        </thead>
+
+        <tbody id="lista-prodotti">
+        </tbody>
+
+        <tfoot id="riepilogo">
+        </tfoot>
+    </table>
+
+    <script src="viviani_es_carrello_js.js"></script>
+</body></html>

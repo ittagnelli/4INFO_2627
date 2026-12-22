@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_forward" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=add_2" />
+
+
+<meta charset="UTF-8">
+<link rel="stylesheet" href="viviani_es_08_js.css">
+<title>TODO JS</title>
+</head>
+<body>
+
+    <h1 class="title">TODO JS</h1>
+
+   
+    <div class="input-box">
+        <input class="todo" type="text" id="todo-input" placeholder="my todo item">
+        
+        <select id="priority-select">
+            <option value="">Seleziona priorità...</option>
+            <option value="bassa">Bassa</option>
+            <option value="media">Media</option>
+            <option value="alta">Alta</option>
+        </select>
+        
+
+  <button id="add-btn" onclick="aggiungi()">+</button>
+  
+    </div>
+    
+
+    <hr>
+
+    <table>
+        <tbody id="todo-list">
+          
+        </tbody>
+    </table>
+
+   
+    <script src="viviani_es_08.js"></script>
+</body>
+</html>
